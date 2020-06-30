@@ -1,5 +1,5 @@
 ## About
-SWERA team collects information about farmers who adopt SWERA's mode of farming. This is collected in a form called adoption form. Data collected is used for further analysis.
+SWERA team collects information about farmers who adopt SWERA's mode of farming. This information is collected in a physical form called adoption form. Data collected is used for further analysis.
 
 The team currently uses physical forms to collect data. We need to digitize the process.
 
